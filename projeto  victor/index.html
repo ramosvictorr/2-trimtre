@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/style.css">
+    <title>flashcard</title>
+</head>
+<main>
+    <section id="container">
+        <article class="cartao">
+         <div class="cartao__conteudo">
+            <h3>programação</h3>
+            <divclass="cartao__conteudo__pergunta">
+                o que é JavaScript?
+         </div>
+            <div class="cartao__conteudo__resposta">
+          O JavaScript é uma linguagem de 
+          programação
+            <div>
+         </div>
+    </section>
+</main>
+<footer>
+projeto desnvolvido pelo alura sem fins lucrativos
+</footer>
+    </body>
+</html
+.cartao:hover .cartao__conteudo {
+    transform: rotateY(180deg);
+}.cartao:hover .cartao__conteudo {
+    transform: rotateY(180deg);
+}.cartao__conteudo {
+    background-color: var(--card-front-color);
+    text-align: center;
+    height: 100%;
+    transform-style: preserve-3d;
+    transition: transform 300ms ease-in-out;
+}
+.cartao__conteudo h3 {
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+    text-align: left;
+    padding: 0.5rem;
+    position: absolute;
+    margin: 0.6rem;
+    border-radius: 0.6rem;
+    font-size: 1vw;
+    backface-visibility: hidden;
+}.cartao__conteudo__pergunta,
+.cartao__conteudo__resposta {
+    backface-visibility: hidden;
+}.cartao__conteudo__resposta {
+    transform: rotateY(180deg);
+}.cartao__conteudo__pergunta,
+.cartao__conteudo__resposta {
+    backface-visibility: hidden;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}.cartao__conteudo__pergunta,
+.cartao__conteudo__resposta {
+    backface-visibility: hidden;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+}
+.cartao__conteudo p {
+    margin-top: 1rem;
+    padding: 2rem;
+    margin-top: 4rem;
+}button:hover {
+    background-color: pink;
+  }div {
+    transform: rotate(45deg);
+  }button {
+    transition: background-color 0.3s ease;
+  }<article class="cartao">
+    <div class="cartao__conteudo">
+        <h3>Programação</h3>
+        <div class="cartao__conteudo__pergunta">
+            <p>0 que é JavaScript?</p>
+        </div>
+        <div class="cartao__conteudo__resposta">
+            <p>0 JavaScript é uma linguagem de programação</p>
+        </div>
+    </div>
+</article><article class="cartao">
+    <div class="cartao__conteudo">
+        <h3>Geografia</h3>
+        <div class="cartao__conteudo__pergunta">
+            <p>Qual a capital da França?</p>
+        </div>
+        <div class="cartao__conteudo__resposta">
+            <p>A capital da França é Paris</p>
+        </div>
+    </div>
+</article><article class="cartao">
+    <div class="cartao__conteudo">
+        <h3>Programação 2.0</h3>
+        <div class="cartao__conteudo__pergunta">
+            <p>0 que é JavaScript?</p>
+        </div>
+        <div class="cartao__conteudo__resposta">
+            <p>0 JavaScript é uma linguagem de programação</p>
+        </div>
+    </div>
+</article>#container {
+    display: flex;
+     flex-wrap: wrap;
+     #container {
+        display: flex;
+         flex-wrap: wrap;
+         justify-content: space-between;
+         padding: 4rem;
+    }#container {
+        display: flex;
+         flex-wrap: wrap;
+         justify-content: space-between;
+         padding: 4rem;
+         gap: 3rem;
+    }criaCartao(
+        categoria,
+        pergunta,
+        resposta
+    )criaCartao(
+        categoria,
+        pergunta,
+        resposta
+    )
+    
+    criaCartao(
+        categoria,
+        pergunta,
+        resposta
+    )
+    
+    criaCartao(
+        categoria,
+        pergunta,
+        resposta
+    )criaCartao(
+        'Programação',
+        'O que é Python?',
+        'O Python é uma linguagem de programação'
+    )
+    
+    criaCartao(
+        'Geografia',
+        'Qual a capital da França?',
+        'A capital da França é Paris'
+    )
+    
+    criaCartao(
+        'Programação',
+        'O que é uma função?',
+        'Uma função é um bloco de código que executa alguma tarefa'
+    )criaCartao(
+        'Programação',
+        'O que é Python?',
+        'O Python é uma linguagem de programação'
+    )
+    
+    criaCartao(
+        'Geografia',
+        'Qual a capital da França?',
+        'A capital da França é Paris'
+    )
+    
+    criaCartao(
+        'Programação',
+        'O que é uma função?',
+        'Uma função é um bloco de código que executa alguma tarefa'
+    )<script src=""></script><script src="perguntas.js"></script><script src="app.js"></script>
+    <script src="perguntas.js"></script>
+    function criaCartao (categoria, pergunta, resposta) {
+
+    }function criaCartao (categoria, pergunta, resposta) {
+        console.log(categoria, pergunta, resposta)
+    }function criaCartao(categoria, pergunta, resposta) {
+        let container 
+}function criaCartao(categoria, pergunta, resposta) {
+    let container = document.getElementById('container')
+}function criaCartao(categoria, pergunta, resposta) {
+    let container = document.getElementById('container')
+    let cartao = document.createElement('article')
+}function criaCartao(categoria, pergunta, resposta) {
+    let container = document.getElementById('container')
+    let cartao = document.createElement('article')
+    cartao.className = 'cartao'
+}cartao.innerHTML = `
+<div class="cartao__conteudo">
+<h3>Programação</h3>
+<div class="cartao__conteudo__pergunta">
+        <p>O que é JavaScript?</p>
+</div>
+<div class="cartao__conteudo__resposta">
+        <p>O JavaScript é uma linguagem de programação</p>
+</div>
+</div>
+`container.appendChild(cartao)        <!-- <article class="cartao">
+    <div class="cartao__conteudo">
+            <h3>Programação</h3>
+            <div class="cartao__conteudo__pergunta">
+                    <p>O que é JavaScript?</p>
+            </div>
+            <div class="cartao__conteudo__resposta">
+                    <p>O JavaScript é uma linguagem de programação</p>
+            </div>
+    </div>
+</article> -->cartao.innerHTML = `
+        <div class="cartao__conteudo">
+            <h3>${categoria}</h3>
+            <div class="cartao__conteudo__pergunta">
+                    <p>${pergunta}</p>
+            </div>
+            <div class="cartao__conteudo__resposta">
+                    <p>${resposta}</p>
+            </div>
+            </div>
+    `    criaCartao(
+        'Lingua inglesa',
+        'Como se diz OI em inglês?',
+        'Oi em ingles é HI (RAI)'
+    ) let container = document.getElementById('container')cartao.innerHTML = `
+    <div class="cartao__conteudo">
+    <!-- Código omitido… -->
+    </div>
+    `let cartao = document.createElement('article')container.appendChild(cartao)let respostaEstaVisivel = false
+    function viraCartao(){
+        respostaestaVisivel = !respostaEstaVisivel
+    }.cartao.active .cartao__conteudo {
+        transform: rotateY(180deg);
+    }function viraCartao() {
+        respostaEstaVisivel = !respostaEstaVisivel
+        cartao.classList.toggle('active', respostaEstaVisivel)
+    }cartao.addEventListener('click', viraCartao)
